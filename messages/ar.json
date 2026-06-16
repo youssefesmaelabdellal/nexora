@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "shop": "المتجر",
+    "categories": "الفئات",
+    "deals": "العروض",
+    "about": "من نحن",
+    "cart": "السلة",
+    "wishlist": "المفضلة",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "search": "بحث"
+  },
+  "announcement": {
+    "shipping": "شحن مجاني للطلبات فوق 500 جنيه",
+    "arrivals": "وصول منتجات جديدة كل يوم اثنين",
+    "sale": "تخفيضات رمضان — خصم حتى 60%"
+  },
+  "hero": {
+    "headline": "مستقبل التسوق",
+    "subheadline": "منتجات مميزة. توصيل فوري. بلا تنازلات.",
+    "cta_primary": "تسوق الآن",
+    "cta_secondary": "استكشف المجموعات"
+  },
+  "categories": {
+    "title": "تسوق حسب الفئة",
+    "electronics": "إلكترونيات",
+    "fashion": "أزياء",
+    "home": "المنزل",
+    "beauty": "جمال",
+    "sports": "رياضة",
+    "toys": "ألعاب",
+    "books": "كتب",
+    "automotive": "سيارات"
+  },
+  "flashSale": {
+    "title": "تخفيضات فلاش",
+    "endsIn": "ينتهي خلال"
+  },
+  "product": {
+    "add_to_cart": "أضف للسلة",
+    "added": "تمت الإضافة",
+    "quick_add": "إضافة سريعة",
+    "add_to_wishlist": "أضف للمفضلة",
+    "in_stock": "متوفر",
+    "out_of_stock": "غير متوفر",
+    "reviews": "تقييمات",
+    "sale": "تخفيض",
+    "new": "جديد",
+    "hot": "رائج",
+    "exclusive": "حصري"
+  },
+  "trending": {
+    "title": "الأكثر رواجاً",
+    "viewAll": "عرض الكل"
+  },
+  "recommendations": {
+    "title": "مختار لك"
+  },
+  "testimonials": {
+    "title": "ماذا يقول عملاؤنا"
+  },
+  "newsletter": {
+    "title": "ابقَ على اطلاع",
+    "subtitle": "اشترك للحصول على عروض حصرية ووصول مبكر للمنتجات الجديدة",
+    "placeholder": "بريدك الإلكتروني",
+    "subscribe": "اشترك",
+    "success": "شكراً لاشتراكك!"
+  },
+  "footer": {
+    "tagline": "مستقبل التسوق في مصر",
+    "shop": "المتجر",
+    "allProducts": "جميع المنتجات",
+    "flashSales": "تخفيضات فلاش",
+    "newArrivals": "وصول جديد",
+    "brands": "العلامات التجارية",
+    "help": "المساعدة",
+    "trackOrder": "تتبع الطلب",
+    "returns": "الإرجاع",
+    "faq": "الأسئلة الشائعة",
+    "contact": "تواصل معنا",
+    "downloadApp": "حمّل التطبيق",
+    "paymentMethods": "طرق الدفع",
+    "cod": "الدفع عند الاستلام"
+  },
+  "loading": {
+    "skip": "تخطي"
+  },
+  "checkout": {
+    "step_address": "العنوان",
+    "step_shipping": "الشحن",
+    "step_payment": "الدفع",
+    "step_review": "المراجعة",
+    "place_order": "تأكيد الطلب",
+    "cod": "الدفع عند الاستلام"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "categories": "Categories",
+    "deals": "Deals",
+    "about": "About",
+    "cart": "Cart",
+    "wishlist": "Wishlist",
+    "login": "Login",
+    "logout": "Logout",
+    "search": "Search"
+  },
+  "announcement": {
+    "shipping": "Free shipping on orders over 500 EGP",
+    "arrivals": "New arrivals every Monday",
+    "sale": "Ramadan sale — up to 60% off"
+  },
+  "hero": {
+    "headline": "The Future of Shopping",
+    "subheadline": "Premium products. Instant delivery. Zero compromise.",
+    "cta_primary": "Shop Now",
+    "cta_secondary": "Explore Collections"
+  },
+  "categories": {
+    "title": "Shop by Category",
+    "electronics": "Electronics",
+    "fashion": "Fashion",
+    "home": "Home & Living",
+    "beauty": "Beauty",
+    "sports": "Sports",
+    "toys": "Toys",
+    "books": "Books",
+    "automotive": "Automotive"
+  },
+  "flashSale": {
+    "title": "Flash Sale",
+    "endsIn": "Ends in"
+  },
+  "product": {
+    "add_to_cart": "Add to Cart",
+    "added": "Added",
+    "quick_add": "Quick Add",
+    "add_to_wishlist": "Add to Wishlist",
+    "in_stock": "In Stock",
+    "out_of_stock": "Out of Stock",
+    "reviews": "reviews",
+    "sale": "Sale",
+    "new": "New",
+    "hot": "Hot",
+    "exclusive": "Exclusive"
+  },
+  "trending": {
+    "title": "Trending Now",
+    "viewAll": "View All"
+  },
+  "recommendations": {
+    "title": "Picked for You"
+  },
+  "testimonials": {
+    "title": "What Our Customers Say"
+  },
+  "newsletter": {
+    "title": "Stay in the Loop",
+    "subtitle": "Subscribe for exclusive deals and early access to new products",
+    "placeholder": "Your email address",
+    "subscribe": "Subscribe",
+    "success": "Thanks for subscribing!"
+  },
+  "footer": {
+    "tagline": "The future of shopping in Egypt",
+    "shop": "Shop",
+    "allProducts": "All Products",
+    "flashSales": "Flash Sales",
+    "newArrivals": "New Arrivals",
+    "brands": "Brands",
+    "help": "Help",
+    "trackOrder": "Track Order",
+    "returns": "Returns",
+    "faq": "FAQ",
+    "contact": "Contact Us",
+    "downloadApp": "Download App",
+    "paymentMethods": "Payment Methods",
+    "cod": "Cash on Delivery"
+  },
+  "loading": {
+    "skip": "Skip"
+  },
+  "checkout": {
+    "step_address": "Address",
+    "step_shipping": "Shipping",
+    "step_payment": "Payment",
+    "step_review": "Review",
+    "place_order": "Place Order",
+    "cod": "Cash on Delivery"
+  }
+}
